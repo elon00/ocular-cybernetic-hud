@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms ocular_cybernetic_hud_reentrancy_blocked
+#print axioms ocular_cybernetic_hud_underpaid_rejected
+#print axioms ocular_cybernetic_hud_zero_owner_rejected
+#print axioms ocular_cybernetic_hud_mint_preserves_cap
+#print axioms ocular_cybernetic_hud_mint_conserves_supply_diff
+end LeanVerify
